@@ -1,0 +1,52 @@
+.region-page{
+    padding:30px;
+}
+
+.subtitle{
+    color:#6b7280;
+    margin-bottom:25px;
+}
+
+.project-list{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.project-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.project-item:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.project-item h3{
+
+    margin:0;
+
+}
+
+.project-item span{
+
+    color:#2563EB;
+
+    font-size:14px;
+
+}
